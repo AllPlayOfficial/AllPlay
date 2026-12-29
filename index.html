@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALLPLAY — Play. Compete. Win.</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #090711;
+      color: white;
+      font-family: Arial, sans-serif;
+      min-height: 100vh;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 7%;
+      border-bottom: 1px solid #282035;
+    }
+    .logo { font-size: 27px; font-weight: 900; }
+    .logo span { color: #a855f7; }
+    nav { display: flex; gap: 22px; }
+    nav a { color: #aaa2b9; text-decoration: none; }
+    .hero {
+      text-align: center;
+      padding: 90px 20px 65px;
+      background: radial-gradient(ellipse at top, #35105b 0%, #090711 65%);
+    }
+    .tag {
+      color: #c084fc;
+      border: 1px solid #7136a3;
+      padding: 8px 15px;
+      border-radius: 30px;
+      display: inline-block;
+      margin-bottom: 25px;
+    }
+    h1 { font-size: clamp(42px, 9vw, 76px); }
+    h1 span { color: #a855f7; }
+    .hero p { color: #aaa2b9; margin: 20px 0 30px; }
+    button {
+      background: #9333ea;
+      color: white;
+      border: 0;
+      padding: 14px 25px;
+      border-radius: 10px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    main { max-width: 1050px; margin: auto; padding: 35px 20px; }
+    h2 { margin-bottom: 22px; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: #15111f;
+      border: 1px solid #30223e;
+      border-radius: 15px;
+      padding: 25px;
+    }
+    .card .emoji { font-size: 32px; }
+    .card h3 { margin: 15px 0 8px; }
+    .card p { color: #aaa2b9; font-size: 14px; line-height: 1.5; }
+    footer { text-align: center; padding: 35px; color: #777; }
+    @media(max-width: 500px) {
+      nav { gap: 10px; font-size: 12px; }
+      header { padding: 18px 15px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">ALL<span>PLAY</span></div>
+    <nav>
+      <a href="#games">Игры</a>
+      <a href="#about">О нас</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="tag">YOUR ENTERTAINMENT WORLD</div>
+    <h1>PLAY. <span>COMPETE.</span></h1>
+    <p>Играй, соревнуйся и открывай новые возможности.</p>
+    <button onclick="document.getElementById('games').scrollIntoView({behavior:'smooth'})">
+      Начать играть
+    </button>
+  </section>
+
+  <main id="games">
+    <h2>Наши развлечения</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="emoji">🧠</div>
+        <h3>Викторины</h3>
+        <p>Проверяй свои знания и набирай очки.</p>
+      </div>
+      <div class="card">
+        <div class="emoji">🏆</div>
+        <h3>Соревнования</h3>
+        <p>Соревнуйся с другими игроками.</p>
+      </div>
+      <div class="card">
+        <div class="emoji">⭐</div>
+        <h3>Достижения</h3>
+        <p>Открывай достижения и повышай уровень.</p>
+      </div>
+    </div>
+  </main>
+
+  <main id="about">
+    <h2>Добро пожаловать в ALLPLAY</h2>
+    <p style="color:#aaa2b9">Одна платформа. Много развлечений.</p>
+  </main>
+
+  <footer>© 2026 ALLPLAY. All rights reserved.</footer>
+</body>
+</html>
